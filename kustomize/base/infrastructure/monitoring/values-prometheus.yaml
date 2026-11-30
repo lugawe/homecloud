@@ -25,7 +25,7 @@ server:
 
   sidecarContainers:
     thanos-sidecar:
-      image: thanosio/thanos:v0.42.2
+      image: thanosio/thanos:v0.42.5
       args:
         - sidecar
         - --tsdb.path=/data
