@@ -32,7 +32,7 @@ server:
         - --prometheus.url=http://localhost:9090
         - --grpc-address=0.0.0.0:10901
         - --http-address=0.0.0.0:10902
-        - --objstore.config-file=/etc/thanos/objstore.yaml
+        - --objstore.config-file=/etc/thanos/monitoring-s3-objstore.yaml
       ports:
         - name: grpc
           containerPort: 10901

@@ -2,7 +2,7 @@ global:
   objstore:
     createSecret: false
     secretName: monitoring-s3-objstore-secret
-    secretKey: objstore.yaml
+    secretKey: monitoring-s3-objstore.yaml
   thanosRules:
     enabled: false
 
