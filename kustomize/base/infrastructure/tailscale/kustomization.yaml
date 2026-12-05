@@ -14,7 +14,7 @@ helmCharts:
     releaseName: tailscale-operator
     repo: https://pkgs.tailscale.com/helmcharts
     name: tailscale-operator
-    version: 1.104.7
+    version: 1.106.4
     includeCRDs: true
     valuesInline:
       oauthSecretVolume:
